@@ -1,0 +1,11 @@
+D:\CaroGame\obj\Debug\CaroGame.csproj.AssemblyReference.cache
+D:\CaroGame\obj\Debug\CaroGame.Properties.Resources.resources
+D:\CaroGame\obj\Debug\CaroGame.csproj.GenerateResource.cache
+D:\CaroGame\obj\Debug\CaroGame.csproj.CoreCompileInputs.cache
+D:\CaroGame\bin\Debug\CaroGame.exe.config
+D:\CaroGame\bin\Debug\CaroGame.exe
+D:\CaroGame\bin\Debug\CaroGame.pdb
+D:\CaroGame\obj\Debug\CaroGame.CaroGame.resources
+D:\CaroGame\obj\Debug\CaroGame.exe
+D:\CaroGame\obj\Debug\CaroGame.pdb
+D:\CaroGame\obj\Debug\CaroGame.exe.config
